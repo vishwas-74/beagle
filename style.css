@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.topSection {
+  border: 1px solid black;
+}
+
+.topSection {
+  padding: 30px;
+  margin: 20px;
+}
+
+.topSection h1 {
+  margin-bottom: 15px;
+}
+
+.topSection p {
+  margin-bottom: 15px;
+}
+
+.imageSection {
+   padding: 0px;
+   margin: 20px;
+}
+
+.imageSection img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.triviaSection {
+  padding: 20px;
+  margin: 20px;
+}
